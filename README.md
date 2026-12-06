@@ -1,6 +1,9 @@
 # AQVORYN — Mini RAG Document Question-Answering API
 
-> **"Your documents. Your questions. Grounded answers."**  
+> **"Your documents. Your questions. Grounded answers."**
+>
+> <img width="1446" height="838" alt="Screenshot 2026-12-06 at 5 06 04 PM" src="https://github.com/user-attachments/assets/785508eb-ec5b-44d1-b120-d104e8a0c37e" />
+
 > An end-to-end **Retrieval-Augmented Generation (RAG)** web application powered by **Google Gemini** (`gemini-embedding-001` & `gemini-3.5-flash-lite`), **Express.js**, and **React 18 + Tailwind CSS** — delivering strictly context-grounded answers with verifiable chunk & page citations.
 
 ---
@@ -38,19 +41,25 @@ Large Language Models are trained on static datasets and can hallucinate when qu
 > Add your screenshots inside the [`screenshots/`](./screenshots) directory using the filenames below and commit them—they will automatically render here on GitHub.
 
 ### 1. Home / Introduction Page (`/`)
-![AQVORYN Home Page](screenshots/01-home.png)
+![AQVORYN Home Page](<img width="1460" height="861" alt="Screenshot 2026-12-06 at 5 06 34 PM" src="https://github.com/user-attachments/assets/75e0a0c3-9879-4194-98a0-fa2719008d80" />
+)
 
 ### 2. Document Q&A Workspace (`/tool`)
-![AQVORYN Document Q&A Tool](screenshots/02-workspace.png)
+![AQVORYN Document Q&A Tool](<img width="1258" height="736" alt="Screenshot 2026-12-06 at 5 07 01 PM" src="https://github.com/user-attachments/assets/e905f14d-1483-4a31-92d4-dc7dd292503f" />
+)
 
 ### 3. Expandable Source Citations & Similarity Scores
-![AQVORYN Source Citations](screenshots/03-citations.png)
+![AQVORYN Source Citations](<img width="891" height="577" alt="Screenshot 2026-12-06 at 5 09 09 PM" src="https://github.com/user-attachments/assets/667e1d18-a7bd-43a6-936c-15a523598a6a" />)
 
 ### 4. How It Works — 5-Step RAG Pipeline (`/how-it-works`)
-![AQVORYN How It Works](screenshots/04-how-it-works.png)
+![AQVORYN How It Works](<img width="1470" height="870" alt="Screenshot 2026-12-06 at 5 07 59 PM" src="https://github.com/user-attachments/assets/5bb9b1b4-5b38-457a-872a-fae72d2c4285" />
+)
 
 ### 5. Architecture & REST API Reference (`/architecture` & `/docs`)
-![AQVORYN Architecture and API](screenshots/05-architecture-api.png)
+![AQVORYN Architecture and API](<img width="1464" height="798" alt="Screenshot 2026-12-06 at 5 09 48 PM" src="https://github.com/user-attachments/assets/1ce201f4-ccb2-45d4-80ec-fc44828f8a35" />
+<img width="1455" height="807" alt="Screenshot 2026-12-06 at 5 10 04 PM" src="https://github.com/user-attachments/assets/e7c3ce90-7329-4661-8cd9-67e22d1d8c84" />
+
+)
 
 ---
 
