@@ -1,0 +1,28 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+server/.env
+.env.local
+.env.*.local
+
+# Build output
+client/dist/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary upload files
+server/uploads/
+uploads/
+
+# IDE files
+.vscode/
+.idea/
+*.swp

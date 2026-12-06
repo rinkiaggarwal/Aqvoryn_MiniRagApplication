@@ -1,0 +1,26 @@
+{
+  "name": "aqvoryn-mini-rag-api",
+  "version": "1.0.0",
+  "description": "AQVORYN – Mini RAG API: Document Question Answering Using Retrieval-Augmented Generation",
+  "type": "module",
+  "main": "server/src/index.js",
+  "scripts": {
+    "install-server": "npm install --prefix server",
+    "install-client": "npm install --prefix client",
+    "install-all": "npm run install-server && npm run install-client",
+    "build": "npm run build --prefix client",
+    "start": "node server/src/index.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "keywords": [
+    "rag",
+    "genai",
+    "gemini",
+    "vector-search",
+    "document-qa",
+    "retrieval-augmented-generation"
+  ],
+  "author": "AQVORYN Team",
+  "license": "MIT"
+}
